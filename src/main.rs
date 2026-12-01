@@ -165,7 +165,7 @@ fn remove_card(collection: &mut Vec<Card>) {                                    
             return;                                                     //return to main menu
         }
         else {
-            println!("Not a valid card number");                        //prompt user and loop again
+            println!("Not a valid card number");                        //prompt user and loop again 
         }
     }
 }
