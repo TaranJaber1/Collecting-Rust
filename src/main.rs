@@ -40,7 +40,7 @@ fn save_collection(collection: &Vec<Card>) {                                    
 }
 
 fn load_collection(collection: &mut Vec<Card>) {                        //fn to load a saved collection
-    let contents = match fs::read_to_string("collection.txt") {         //content variable stores everything from the "collection.txt"
+    let contents = match fs::read_to_string("collection.txt") {         //content variable loads everything from the "collection.txt" file
        Ok(data) => data,                                                //makes sure contents were loaded properly                                               
         Err(_) => {                                                     //else catch error and returns
             println!("Could not load collection.");
